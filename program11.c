@@ -1,0 +1,17 @@
+//calculate total marks and percentage of n students in c
+#include <stdio.h>
+int main() {
+    int n, i;
+    float marks[100], total = 0.0, percentage;
+    printf("enter the number of students:");
+    scanf("%d", &n);
+    for(i = 0; i < n; i++){
+        printf("enter marks of student %d:", i + 1);
+        scanf("%f", &marks[i]);
+        total += marks[i];          
+    }
+    percentage = (total / (n * 100)) * 100;
+    printf("Total marks = %.2f\n", total);
+    printf("Percentage = %.2f\n", percentage);
+return 0;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+}
